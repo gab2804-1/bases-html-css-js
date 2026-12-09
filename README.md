@@ -1,2 +1,1 @@
-# bases-html-css-js
-Exercices et pages web statiques en HTML, CSS et JavaScript écrits à la main.
+Ce dépôt contient des exercices, essais et pages statiques conçus sans CMS ni framework afin de consolider les bases du développement web en HTML, CSS et JavaScript. L'objectif est de garder un code lisible, structuré et facile à maintenir.
